@@ -23,7 +23,7 @@
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1067.0",
     "@aws-sdk/lib-storage": "^3.1067.0",
-    "@nestjs/bullmq": "^11.0.4",
+    "@nestjs/bullmq": "^11.0.5",
     "@nestjs/common": "^11.0.1",
     "@nestjs/config": "^4.0.0",
     "@nestjs/core": "^11.0.1",
@@ -34,7 +34,7 @@
     "@types/stripe": "^8.0.416",
     "bcryptjs": "^2.4.3",
     "body-parser": "^2.3.0",
-    "bullmq": "^5.78.1",
+    "bullmq": "^6.9.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.1",
     "cloudinary": "^1.41.3",
